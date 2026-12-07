@@ -1,4 +1,4 @@
 .out/
 **/.out/
-.out_temp
-**/.out_temp/
+.out_tmp
+**/.out_tmp/
