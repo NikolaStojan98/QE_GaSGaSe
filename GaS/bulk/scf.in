@@ -1,0 +1,42 @@
+&CONTROL
+ calculation='scf'
+ prefix='GaS_bulk'
+ outdir='./out'
+ pseudo_dir='../pseudo'
+ forc_conv_thr = 5.0d-4
+ etot_conv_thr = 1.0d-5
+ tprnfor=.true.
+ tstress=.true.
+/
+&SYSTEM
+ ibrav=0
+ nat=8
+ ntyp=2
+ ecutwfc=45
+ ecutrho=300
+ occupations='smearing'
+ smearing='gaussian'
+ degauss=0.001
+/
+&ELECTRONS
+ conv_thr=1.0d-9
+ mixing_beta=0.5
+/
+ATOMIC_SPECIES
+Ga 69.723 Ga.pbe-dn-kjpaw_psl.1.0.0.upf
+S  32.06  S.pbe-n-kjpaw_psl.1.0.0
+CELL_PARAMETERS angstrom
+  3.5932500000  0.0000000000  0.0000000000
+ -1.7966250000  3.1118457821  0.0000000000
+  0.0000000000  0.0000000000 16.0147000000
+ATOMIC_POSITIONS crystal
+S   0.6666666667  0.3333333333  0.1068500000
+Ga  0.3333333333  0.6666666667  0.1735500000
+Ga  0.3333333333  0.6666666667  0.3264500000
+S   0.6666666667  0.3333333333  0.3931500000
+S   0.3333333333  0.6666666667  0.6068500000
+Ga  0.6666666667  0.3333333333  0.6735500000
+Ga  0.6666666667  0.3333333333  0.8264500000
+S   0.3333333333  0.6666666667  0.8931500000
+K_POINTS automatic
+15 15 5 0 0 0

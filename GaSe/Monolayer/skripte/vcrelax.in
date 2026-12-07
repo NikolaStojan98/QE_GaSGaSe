@@ -1,0 +1,47 @@
+&CONTROL
+ calculation='vc-relax'
+ prefix='GaSe_mono'
+ outdir='./out'
+ pseudo_dir='../pseudo'
+ forc_conv_thr=7.8d-4 ! 0.02 eV/A
+ etot_conv_thr=7.3d-6 ! 1e-4 eV
+ tprnfor=.true.
+ tstress=.true.
+/
+&SYSTEM
+ ibrav=0
+ nat=4
+ ntyp=2
+ nosym=.true.
+ ecutwfc=45
+ ecutrho=264.6
+ occupations='smearing'
+ smearing='gaussian'
+ degauss=0.001
+/
+&ELECTRONS
+ conv_thr=1.0d-9
+ mixing_beta=0.5
+/
+&IONS
+ ion_dynamics='bfgs'
+/
+&CELL
+ cell_dynamics='bfgs'
+ cell_dofree='2Dxy'
+ press_conv_thr=0.5
+/
+ATOMIC_SPECIES
+Ga 69.723 Ga.paw.pbe.z_13.atompaw.jth.v1.1-std.upf
+Se 78.971 Se.us.pbe.z_6.uspp.gbrv.v1.upf
+CELL_PARAMETERS angstrom
+3.75100000 0.00000000 0.00000000
+-1.87550000 3.24846129 0.00000000
+0.00000000 0.00000000 21.74551760
+ATOMIC_POSITIONS crystal
+Se 0.66666667 0.33333333 0.39195839
+Ga 0.00000000 0.00000000 0.44502664
+Ga 0.00000000 0.00000000 0.55717599
+Se 0.66666667 0.33333333 0.61018808
+K_POINTS automatic
+8 8 1 0 0 0
